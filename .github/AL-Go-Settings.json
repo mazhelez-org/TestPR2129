@@ -2,5 +2,5 @@
   "$schema": "https://raw.githubusercontent.com/microsoft/AL-Go/copilot/fix-deliver-to-blob-storage/Actions/.Modules/settings.schema.json",
   "type": "PTE",
   "templateUrl": "https://github.com/microsoft/AL-Go@copilot/fix-deliver-to-blob-storage",
-  "templateSha": "463560d7278c10e354abe25adfd8f174e173c9da"
+  "templateSha": "554251644702f364e45eed2f9ad699fba087289a"
 }
